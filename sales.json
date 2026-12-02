@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1796206280937,
+    "createdAt": "2026-12-02T10:11:20.937Z",
+    "customer": "",
+    "item": "omo",
+    "amount": 150,
+    "method": "cash",
+    "phone": null,
+    "status": "paid",
+    "note": ""
+  },
+  {
+    "id": 1796191471745,
+    "createdAt": "2026-12-02T06:04:31.745Z",
+    "customer": "",
+    "item": "one unga 2k",
+    "amount": 149,
+    "method": "mpesa",
+    "phone": "254792584062",
+    "status": "failed",
+    "note": "Could not get M-Pesa token. Check your consumer key and secret."
+  }
+]
